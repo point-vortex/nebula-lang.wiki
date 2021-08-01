@@ -2,69 +2,69 @@
 ## sin
 ### Prototype
 ```glsl
-float sin(float value);
+float sinf(float value);
 double sin(double value);
 ```
 
 ## cos
 ### Prototype
 ```glsl
-float cos(float value);
+float cosf(float value);
 double cos(double value);
 ```
 
 ## tan
 ### Prototype
 ```glsl
-float tan(float value);
+float tanf(float value);
 double tan(double value);
 ```
 
 ## ctg
 ### Prototype
 ```glsl
-float ctg(float value);
+float ctgf(float value);
 double ctg(double value);
 ```
 
-## asin
+## arcsin
 ### Prototype
 ```glsl
-float asin(float value);
+float asinf(float value);
 double asin(double value);
 ```
 
-## acos
+## arccos
 ### Prototype
 ```glsl
-float acos(float value);
+float acosf(float value);
 double acos(double value);
 ```
 
-## atan
+## arctan
 ### Prototype
 ```glsl
-float atan(float value);
+float atanf(float value);
 double atan(double value);
 ```
 
-## actg
+## arcctg
 ### Prototype
 ```glsl
-float actg(float value);
+float actgf(float value);
 double actg(double value);
 ```
 
 ## radians
 ### Prototype
 ```glsl
-float radians(float value);
+float radiansf(float value);
 double radians(double value);
 ```
 
 ## degrees
 ### Prototype
 ```glsl
-float degrees(float value);
+float degreesf(float value);
 double degrees(double value);
 ```
